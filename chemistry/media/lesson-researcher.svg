@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="title">
+  <title id="title">رسم باحث يوضح المراجعة والتواصل</title>
+  <circle cx="150" cy="76" r="35" fill="#edf5fa" stroke="#3b84b6" stroke-width="3"/>
+  <path d="M112 180c7-47 23-66 38-66s31 19 38 66" fill="#dcefe7" stroke="#49aa80" stroke-width="3"/>
+  <path d="M125 74c9-26 42-30 52-4" fill="none" stroke="#17324d" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#49aa80"><circle cx="66" cy="78" r="10"/><circle cx="234" cy="78" r="10"/><circle cx="65" cy="148" r="7"/><circle cx="235" cy="148" r="7"/></g>
+  <g stroke="#3b84b6" stroke-width="3" stroke-dasharray="5 5"><path d="M76 78h38"/><path d="M186 78h38"/><path d="M72 148h38"/><path d="M190 148h38"/></g>
+  <path d="M126 181h48" stroke="#17324d" stroke-width="4" stroke-linecap="round"/>
+</svg>
