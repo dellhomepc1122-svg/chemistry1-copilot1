@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="title">
+  <title id="title">رسم تجربة يوضح خطوات البحث</title>
+  <g fill="none" stroke="#49aa80" stroke-width="3">
+    <path d="M90 48h72v42l40 69a24 24 0 0 1-21 36H71a24 24 0 0 1-21-36l40-69z"/>
+    <path d="M80 143h92"/>
+  </g>
+  <path d="M74 158c25-14 61 15 91-2v27H71z" fill="#dcefe7"/>
+  <g fill="#3b84b6"><circle cx="103" cy="169" r="5"/><circle cx="128" cy="163" r="7"/><circle cx="145" cy="173" r="4"/></g>
+  <path d="M211 64h48v46h-48z" fill="#edf5fa" stroke="#3b84b6" stroke-width="3"/>
+  <path d="M220 92l10 10 21-24" fill="none" stroke="#49aa80" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 130h43M214 146h31" stroke="#17324d" stroke-width="3" stroke-linecap="round"/>
+</svg>

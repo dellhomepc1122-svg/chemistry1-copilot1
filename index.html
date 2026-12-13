@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="شاشة دخول مبتكرة لمادة الكيمياء 1">
+  <title>كيمياء 1 | ابدأ رحلتك</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#49aa80">
+  <link rel="stylesheet" href="css/entrance.css">
+</head>
+<body>
+  <main class="entrance" data-entrance>
+    <canvas class="splash-canvas" data-splash-canvas aria-hidden="true"></canvas>
+
+    <a class="skip-splash" href="home" data-skip>تخطي</a>
+
+    <header class="splash-header">
+      <a class="brand" href="./" aria-label="الصفحة الافتتاحية">
+        <span class="brand-mark" data-brand-source>H₂O</span>
+        <span><strong>كيمياء 1</strong><small>الصف الأول ثانوي</small></span>
+      </a>
+      <div class="official-logos" aria-label="شعارات الجهات الرسمية">
+        <img src="media/moe-logo.png" alt="وزارة التعليم">
+        <img src="media/vision2030-logo.svg" alt="رؤية المملكة العربية السعودية 2030">
+      </div>
+    </header>
+
+    <section class="splash-body" aria-labelledby="splash-title">
+      <div class="molecule-assembly" data-molecule-assembly aria-hidden="true">
+        <span class="assembly-ring ring-a"></span>
+        <span class="assembly-ring ring-b"></span>
+        <span class="assembly-ring ring-c"></span>
+        <span class="bond bond-a"></span>
+        <span class="bond bond-b"></span>
+        <span class="atom atom-oxygen"><b>O</b></span>
+        <span class="atom atom-hydrogen atom-h1"><b>H</b></span>
+        <span class="atom atom-hydrogen atom-h2"><b>H</b></span>
+        <span class="assembly-label">H₂O</span>
+      </div>
+
+      <div class="splash-copy" data-splash-copy>
+        <span class="chapter">الوحدة الأولى · مقدمة في الكيمياء</span>
+        <h1 id="splash-title">كيمياء 1</h1>
+        <h2>مقدمة في الكيمياء</h2>
+        <p>مرحباً بك في رحلة تكتشف فيها عالم المادة، وتتعلم كيف يفكر العلماء.</p>
+        <div class="start-wrap" data-start-wrap>
+          <a class="start-button" href="home" data-start aria-disabled="true" tabindex="-1">
+            <span>ابدأ</span>
+            <b aria-hidden="true">←</b>
+          </a>
+          <small>ابدأ رحلتك التعليمية الآن</small>
+        </div>
+      </div>
+    </section>
+
+    <footer class="splash-footer">
+      <span class="splash-status" data-splash-status aria-live="polite">يتم تجميع الذرات...</span>
+      <div class="splash-progress" aria-hidden="true"><i data-splash-progress></i></div>
+      <span class="splash-hint">اضغط أو اسحب؛ وعلى الكمبيوتر حرك المؤشر</span>
+    </footer>
+
+    <div class="splash-transition" aria-hidden="true"></div>
+  </main>
+
+  <script src="js/entrance.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>

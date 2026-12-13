@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="title">
+  <title id="title">رسم مادة يوضح الكتلة والحجم</title>
+  <rect x="30" y="38" width="240" height="154" rx="18" fill="#f7faf9" stroke="#d9e6e2"/>
+  <g fill="none" stroke="#49aa80" stroke-width="3">
+    <rect x="60" y="75" width="68" height="68" rx="8"/><path d="M78 70v-10m32 10v-10"/>
+  </g>
+  <g fill="#3b84b6"><circle cx="196" cy="82" r="12"/><circle cx="226" cy="82" r="12"/><circle cx="211" cy="108" r="12"/></g>
+  <path d="M60 164h68M196 164h54" stroke="#17324d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M94 150v14M223 150v14" stroke="#17324d" stroke-width="2"/>
+  <text x="94" y="188" text-anchor="middle" fill="#17324d" font-size="14" font-family="Arial">كتلة</text>
+  <text x="223" y="188" text-anchor="middle" fill="#17324d" font-size="14" font-family="Arial">حجم</text>
+</svg>

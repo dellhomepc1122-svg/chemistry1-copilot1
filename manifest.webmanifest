@@ -1,0 +1,27 @@
+{
+  "name": "كيمياء 1 - مقدمة في الكيمياء",
+  "short_name": "كيمياء 1",
+  "description": "موقع تعليمي تفاعلي لمادة الكيمياء 1 للصف الأول ثانوي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#49aa80",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icons/chemistry-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/chemistry-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

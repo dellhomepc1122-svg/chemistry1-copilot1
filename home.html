@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="موقع تعليمي لمادة الكيمياء 1 للصف الأول ثانوي وفق المنهج السعودي">
+  <title>كيمياء 1 | مقدمة في الكيمياء</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#49aa80">
+  <link rel="stylesheet" href="css/style.css?v=20261213">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="home.html" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">H₂O</span>
+        <span><strong>كيمياء 1</strong><small>الصف الأول ثانوي</small></span>
+      </a>
+      <div class="official-logos" aria-label="شعارات الجهات الرسمية">
+        <img src="media/moe-logo.png" alt="وزارة التعليم" title="وزارة التعليم">
+        <img src="media/vision2030-logo.svg" alt="رؤية المملكة العربية السعودية 2030" title="رؤية المملكة العربية السعودية 2030">
+      </div>
+      <button class="menu-button" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a class="active" href="home.html">الرئيسية</a>
+        <a href="lesson-1.html">قصة مادتين</a>
+        <a href="lesson-2.html">الكيمياء والمادة</a>
+        <a href="lesson-3.html">الطرائق العلمية</a>
+        <a href="lesson-4.html">البحث العلمي</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">الفصل الأول · المنهج السعودي</span>
+          <h1>اكتشف عالم <span>الكيمياء</span></h1>
+          <p>رحلة مبسطة في مقدمة الكيمياء، تبدأ بقصة مادتين وتنتهي بفهم كيف يعمل العلم والباحثون.</p>
+          <a class="primary-button" href="lesson-1.html">ابدأ الدرس الأول ←</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="lab-flask">
+            <span class="flask-neck"></span>
+            <span class="flask-liquid"><i></i><i></i><i></i></span>
+          </div>
+          <div class="molecule">H<sub>2</sub>O</div>
+          <span class="atom atom-one"></span>
+          <span class="atom atom-two"></span>
+          <span class="atom atom-three"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="progress-panel container" data-progress aria-label="تقدمك في الفصل">
+      <div class="progress-top">
+        <strong>تقدمك في الفصل</strong>
+        <span data-progress-count>0 من 4</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+        <div class="progress-bar" data-progress-bar></div>
+      </div>
+      <span class="progress-text" data-progress-text>أكملت 0 من 4 دروس</span>
+    </section>
+
+    <section class="unit-section container" data-home-order="1" aria-labelledby="welcome-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">مقدمة ترحيبية</span>
+          <h2 id="welcome-title">مرحباً بك في كيمياء 1</h2>
+        </div>
+        <p>ستتعلم كيف نلاحظ المادة، ونطرح الأسئلة، ونبني تفسيرات علمية قابلة للاختبار.</p>
+      </div>
+      <div class="welcome-panel welcome-only">
+        <div>
+          <span class="section-kicker">مقدمة الوحدة</span>
+          <h3>الكيمياء في كل مكان</h3>
+          <p>من تنفسنا إلى الطهي، ومن تنظيف المنزل إلى صناعة المواد؛ تشرح الكيمياء التغيرات التي تحدث حولنا. هذه الوحدة تبني لديك عادات الملاحظة والتفسير والتواصل العلمي.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="2" aria-labelledby="importance-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">لماذا ندرس هذه الوحدة؟</span>
+          <h2 id="importance-title">أهمية الوحدة وعلاقتها برؤية 2030</h2>
+        </div>
+        <p>تدعم الوحدة مهارات التفكير والابتكار اللازمة لبناء اقتصاد معرفي ومستدام.</p>
+      </div>
+      <div class="info-grid">
+        <article class="audience-card">
+          <span>الفئة المستهدفة</span>
+          <strong>طلاب الصف الأول ثانوي</strong>
+          <small>المقرر: الكيمياء 1 · الفصل الأول</small>
+        </article>
+        <article class="info-card">
+          <span>01</span>
+          <h3>فهم العالم</h3>
+          <p>تربط المفاهيم الكيميائية بحوادث يومية، وتحوّل الملاحظة إلى تفسير مبني على الأدلة.</p>
+        </article>
+        <article class="info-card">
+          <span>02</span>
+          <h3>مهارات المستقبل</h3>
+          <p>تنمّي حل المشكلات، والقياس، والبحث، والتواصل؛ وهي مهارات أساسية للمجالات العلمية والتقنية.</p>
+        </article>
+        <article class="info-card vision-card">
+          <span>03</span>
+          <h3>رؤية المملكة 2030</h3>
+          <p>تدعم تنمية رأس المال البشري والابتكار، وتعزز المشاركة في البحث والتطوير وحلول الاستدامة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="4" aria-labelledby="journey-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">خريطة الرحلة</span>
+          <h2 id="journey-title">رحلة التعلم</h2>
+        </div>
+        <p>تسير الرحلة من تشخيص ما تعرفه، إلى الاستكشاف، ثم التطبيق والتقييم.</p>
+      </div>
+      <div class="journey-track">
+        <article><b class="journey-icon">1</b><span>اختبار قبلي</span><small>اكتشف نقطة البداية</small></article>
+        <article><b class="journey-icon">2</b><span>استكشف</span><small>تعرف المفاهيم</small></article>
+        <article><b class="journey-icon">3</b><span>تعلّم</span><small>شاهد واقرأ وجرب</small></article>
+        <article><b class="journey-icon">4</b><span>طبّق</span><small>حل نشاطاً تفاعلياً</small></article>
+        <article><b class="journey-icon">5</b><span>قيّم</span><small>اختبار ختامي وملخص</small></article>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="3" aria-labelledby="bloom-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">أهداف التعلم</span>
+          <h2 id="bloom-title">الأهداف وفق هرم بلوم</h2>
+        </div>
+        <p>تنتقل الأهداف من تذكر المفاهيم إلى التحليل والتقييم والإبداع.</p>
+      </div>
+      <div class="bloom-grid bloom-pyramid">
+        <article><b class="goal-icon goal-green">تذكر</b><span>تعرف المادة والكتلة والحجم والفرضية.</span></article>
+        <article><b class="goal-icon goal-blue">فهم</b><span>اشرح الفرق بين التغير الفيزيائي والكيميائي.</span></article>
+        <article><b class="goal-icon goal-green">تطبيق</b><span>طبق خطوات المنهج العلمي في موقف جديد.</span></article>
+        <article><b class="goal-icon goal-blue">تحليل</b><span>حلل بيانات تجريبية وحدد المتغيرات.</span></article>
+        <article><b class="goal-icon goal-green">تقييم</b><span>قيّم صحة تفسير أو نتيجة اعتماداً على الأدلة.</span></article>
+        <article><b class="goal-icon goal-blue">إبداع</b><span>صمّم سؤالاً تجريبياً واقتراحاً لحل مشكلة.</span></article>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="5" aria-labelledby="concept-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">مقدمة كيمياء 1</span>
+          <h2 id="concept-title">مختبر المفاهيم</h2>
+        </div>
+        <p>اختر مفهوماً لاستكشاف تعريفه، ودوره، ومثالاً من الحياة اليومية.</p>
+      </div>
+      <div class="concept-lab">
+        <div class="concept-tabs" role="tablist" aria-label="مفاهيم الوحدة">
+          <button type="button" role="tab" aria-selected="true" data-concept data-title="المادة" data-text="كل ما له كتلة ويشغل حيزاً من الفضاء." data-tip="مثال: الماء والهواء والحديد مواد؛ لأن لها كتلة وتشغل حيزاً.">المادة</button>
+          <button type="button" role="tab" aria-selected="false" data-concept data-title="التغير الكيميائي" data-text="تغير ينتج مادة جديدة بصفاتها الخاصة." data-tip="مثال: صدأ الحديد؛ حيث تتكون مادة جديدة تختلف عن الحديد النقي.">التغير الكيميائي</button>
+          <button type="button" role="tab" aria-selected="false" data-concept data-title="المنهج العلمي" data-text="خطوات منظمة للملاحظة والطرح والاختبار والتفسير." data-tip="مثال: نلاحظ ظاهرة، نطرح سؤالاً، نختبر فرضية، ونحلل البيانات.">المنهج العلمي</button>
+        </div>
+        <div class="concept-display" data-concept-panel aria-live="polite">
+          <span>مفهوم اليوم</span>
+          <h3 data-concept-heading>المادة</h3>
+          <p data-concept-text>كل ما له كتلة ويشغل حيزاً من الفضاء.</p>
+          <div><strong>مثال تطبيقي</strong><p data-concept-tip>الماء والهواء والحديد مواد؛ لأن لها كتلة وتشغل حيزاً.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="5.1" aria-labelledby="formative-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">نشاط تفاعلي</span>
+          <h2 id="formative-title">تقويم تكويني: ماذا تلاحظ؟</h2>
+        </div>
+        <p>اقرأ الموقف، واختر أفضل وصف علمي، ثم راجع التفسير الفوري.</p>
+      </div>
+      <div class="formative-card" data-formative>
+        <div class="scenario">
+          <span>موقف مختبر</span>
+          <h3>ظهور فقاعات وتغير في الحرارة عند خلط مادتين</h3>
+          <p>أي تفسير مدعوم بالأدلة هو الأنسب؟</p>
+        </div>
+        <div class="scenario-options">
+          <button type="button" data-formative-choice data-correct="false">المادتان تغيرتا مكانهما فقط</button>
+          <button type="button" data-formative-choice data-correct="true">قد حدث تفاعل كيميائي؛ لأن ظهور غاز وتغير الحرارة أدلة على تغير</button>
+          <button type="button" data-formative-choice data-correct="false">لا يمكن أن يحدث أي تغير دون رؤية لون جديد</button>
+        </div>
+        <p class="formative-feedback" data-formative-result aria-live="polite">اختر إجابة لتظهر التغذية الراجعة.</p>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="7.2" aria-labelledby="source-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">مصدر إثرائي معتمد</span>
+          <h2 id="source-title">توسع معرفتك من مصدر رسمي</h2>
+        </div>
+        <p>يمكنك زيارة موقع وزارة التعليم السعودية للاطلاع على أخبار التعليم والموارد الرسمية.</p>
+      </div>
+      <a class="source-card" href="https://www.moe.gov.sa/" target="_blank" rel="noopener noreferrer">
+        <span class="source-icon" aria-hidden="true">↗</span>
+        <div><strong>وزارة التعليم السعودية</strong><p>الموقع الرسمي للوزارة — موارد وأخبار وخدمات تعليمية معتمدة.</p></div>
+        <b>افتح المصدر</b>
+      </a>
+    </section>
+
+    <section class="unit-section container" data-home-order="7.1" aria-labelledby="cross-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">ترابط معرفي</span>
+          <h2 id="cross-title">ربط الوحدة بالمناهج الأخرى</h2>
+        </div>
+        <p>تظهر المفاهيم الكيميائية في مواد متعددة، ويصبح التعلم أكثر معنى عندما نربطها.</p>
+      </div>
+      <div class="cross-grid">
+        <article><b>الرياضيات</b><p>تستخدم المعادلات والنسب والقياس وتحليل البيانات.</p></article>
+        <article><b>الفيزياء</b><p>تربط الطاقة والحركة والحرارة بالتغيرات التي نلاحظها.</p></article>
+        <article><b>الأحياء</b><p>تشرح التفاعلات الكيميائية التنفس والهضم والنمو.</p></article>
+        <article><b>اللغة العربية</b><p>تدعم كتابة الملاحظات والتفسيرات بلغة دقيقة وواضحة.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" data-home-order="6">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">خريطة التعلم</span>
+          <h2>دروس الفصل الأول</h2>
+        </div>
+        <p>اربط المفاهيم ببعضها، ثم اختبر فهمك بعد كل درس.</p>
+      </div>
+
+      <div class="lesson-grid">
+        <article class="lesson-card accent-teal">
+          <span class="lesson-number">01</span>
+          <div class="lesson-icon" aria-hidden="true">⚗</div>
+          <h3>قصة مادتين</h3>
+          <p>كيف أدت ملاحظات بسيطة إلى اكتشافات غيرت فهمنا للمادة؟</p>
+          <a href="lesson-1.html">ادخل إلى الدرس <span>←</span></a>
+        </article>
+        <article class="lesson-card accent-coral">
+          <span class="lesson-number">02</span>
+          <div class="lesson-icon" aria-hidden="true">◉</div>
+          <h3>الكيمياء والمادة</h3>
+          <p>تعرف على الكيمياء، المادة، كتلتها، وحجمها وخصائصها.</p>
+          <a href="lesson-2.html">ادخل إلى الدرس <span>←</span></a>
+        </article>
+        <article class="lesson-card accent-blue">
+          <span class="lesson-number">03</span>
+          <div class="lesson-icon" aria-hidden="true">⌕</div>
+          <h3>الطرائق العلمية</h3>
+          <p>خطوات منظمة تبدأ بالملاحظة وتنتهي بتفسير النتائج.</p>
+          <a href="lesson-3.html">ادخل إلى الدرس <span>←</span></a>
+        </article>
+        <article class="lesson-card accent-gold">
+          <span class="lesson-number">04</span>
+          <div class="lesson-icon" aria-hidden="true">◎</div>
+          <h3>البحث العلمي</h3>
+          <p>فرق بين البحث النقي والتطبيقي، وفهم دور النتائج.</p>
+          <a href="lesson-4.html">ادخل إلى الدرس <span>←</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="unit-section container" data-home-order="9" aria-labelledby="summary-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">تثبيت التعلم</span>
+          <h2 id="summary-title">ملخص الوحدة</h2>
+        </div>
+        <p>راجع الأفكار الأساسية قبل الانتقال إلى الفصل التالي.</p>
+      </div>
+      <div class="summary-grid">
+        <article><span>01</span><h3>المادة والكتلة والحجم</h3><p>المادة لها كتلة وتشغل حيزاً، ويمكن وصفها بخصائص قابلة للقياس والملاحظة.</p></article>
+        <article><span>02</span><h3>التغيرات</h3><p>التغير الفيزيائي لا ينتج مادة جديدة، بينما التغير الكيميائي ينتج مادة بصفات مختلفة.</p></article>
+        <article><span>03</span><h3>المنهج العلمي</h3><p>الملاحظة والفرضية والتجريب والبيانات والتفسير خطوات مترابطة لبناء معرفة موثوقة.</p></article>
+        <article><span>04</span><h3>البحث العلمي</h3><p>البحث النقي يوسع المعرفة، والبحث التطبيقي يوظفها لحل مشكلة أو تطوير منتج.</p></article>
+      </div>
+    </section>
+
+    <section class="review-section container" aria-labelledby="review-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">مراجعة سريعة</span>
+          <h2 id="review-title">بطاقات المصطلحات</h2>
+        </div>
+        <p>اضغط على البطاقة لتكشف التعريف، ثم اضغط مرة أخرى للرجوع.</p>
+      </div>
+      <div class="review-grid">
+        <article class="flip-card" data-flip-card tabindex="0" role="button" aria-label="اقلب بطاقة المادة">
+          <div class="flip-card-inner"><div class="flip-face"><div><h3>المادة</h3><span class="flip-hint">اضغط للكشف</span></div></div><div class="flip-face flip-back"><p>كل ما له كتلة ويشغل حيزاً من الفضاء.</p></div></div>
+        </article>
+        <article class="flip-card" data-flip-card tabindex="0" role="button" aria-label="اقلب بطاقة الكتلة">
+          <div class="flip-card-inner"><div class="flip-face"><div><h3>الكتلة</h3><span class="flip-hint">اضغط للكشف</span></div></div><div class="flip-face flip-back"><p>مقدار ما تحتويه المادة من مادة، وتقاس بالميزان.</p></div></div>
+        </article>
+        <article class="flip-card" data-flip-card tabindex="0" role="button" aria-label="اقلب بطاقة الفرضية">
+          <div class="flip-card-inner"><div class="flip-face"><div><h3>الفرضية</h3><span class="flip-hint">اضغط للكشف</span></div></div><div class="flip-face flip-back"><p>توقع قابل للاختبار يشرح ظاهرة أو يجيب عن سؤال.</p></div></div>
+        </article>
+        <article class="flip-card" data-flip-card tabindex="0" role="button" aria-label="اقلب بطاقة المتغير المستقل">
+          <div class="flip-card-inner"><div class="flip-face"><div><h3>المتغير المستقل</h3><span class="flip-hint">اضغط للكشف</span></div></div><div class="flip-face flip-back"><p>المتغير الذي يغيره الباحث عمداً في التجربة.</p></div></div>
+        </article>
+        <article class="flip-card" data-flip-card tabindex="0" role="button" aria-label="اقلب بطاقة الحجم">
+          <div class="flip-card-inner"><div class="flip-face"><div><h3>الحجم</h3><span class="flip-hint">اضغط للكشف</span></div></div><div class="flip-face flip-back"><p>مقدار الحيز الذي تشغله المادة.</p></div></div>
+        </article>
+        <article class="flip-card" data-flip-card tabindex="0" role="button" aria-label="اقلب بطاقة البحث التطبيقي">
+          <div class="flip-card-inner"><div class="flip-face"><div><h3>البحث التطبيقي</h3><span class="flip-hint">اضغط للكشف</span></div></div><div class="flip-face flip-back"><p>بحث يستخدم المعرفة لحل مشكلة أو تطوير طريقة أو منتج.</p></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="study-tip container">
+      <div>
+        <span class="eyebrow">نصيحة للدراسة</span>
+        <h2>اقرأ، لاحظ، ثم جرّب</h2>
+      </div>
+      <p>كل درس يحتوي شرحاً مبسطة وأمثلة من الحياة اليومية، ثم اختباراً قصيراً لتعرف مستوى فهمك فوراً.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>مادة الكيمياء 1 · الفصل الأول · مقدمة في الكيمياء</p>
+      <a href="#top" aria-label="العودة إلى أعلى الصفحة">↑ أعلى الصفحة</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js?v=20261213"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>
